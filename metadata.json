@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EventCheck",
+  "description": "Profesionalna aplikacija za upravljanje događajima, generisanje QR kodova i čekiranje gostiju u realnom vremenu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
